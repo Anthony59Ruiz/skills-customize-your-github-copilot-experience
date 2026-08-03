@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "working-with-files-and-json",
+      "title": "Working with Files and JSON",
+      "description": "Learn how to read, write, and parse files in Python",
+      "path": "assignments/working-with-files-and-json",
+      "dueDate": "2026-08-10",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
